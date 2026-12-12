@@ -1,6 +1,14 @@
 public class Main {
 
     public static void main(String[] args) {
+        if (args.length > 0 && "--cli".equalsIgnoreCase(args[0])) {
+            runConsoleDemo();
+            return;
+        }
+        TaskManagerGUI.launch();
+    }
+
+    public static void runConsoleDemo() {
 
         // 1) Singleton
         TaskManager m1 = TaskManager.getInstance();

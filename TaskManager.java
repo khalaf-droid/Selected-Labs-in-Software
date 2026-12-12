@@ -48,6 +48,10 @@ public class TaskManager implements TaskService {
         tasks[number - 1].markDone();
     }
 
+    public Task[] getTasksSnapshot() {
+        return java.util.Arrays.copyOf(tasks, count);
+    }
+
     @Override
     public void showTasks() {
         System.out.println("\n--- Tasks (" + count + ") ---");
