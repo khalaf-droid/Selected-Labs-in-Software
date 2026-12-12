@@ -1,0 +1,9 @@
+<component name="libraryTable">
+  <library name="TaskManagementSystem">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/TaskManagementSystem.zip!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
